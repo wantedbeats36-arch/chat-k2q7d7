@@ -1,0 +1,24 @@
+
+# VibeKit internal v8 — agent state, never deployed
+.openclaw/
+.vibekit/
+memory/
+node_modules/
+node_modules.next/
+openclaw-workspace-state.json
+openclaw-workspace-state.json.*.tmp
+.nfs*
+openclaw-mcp.json
+.gitconfig
+.git-credential-helper.sh
+.vibekit-env
+.env
+.vibekit-attachments/
+.worktrees/
+STATUS.md
+qa-reports/
+.vk-write-*
+.vktmp-*
+*.vktmp-*
+/USER.md
+/MEMORY.md
